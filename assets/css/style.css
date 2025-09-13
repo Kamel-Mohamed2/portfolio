@@ -1,0 +1,113 @@
+:root {
+  --mainColorI: #25283f;
+  --mainColorII: #25283f;
+  --secondaryColorI: #05a7fb;
+  --secondaryColorII: #67e5de;
+  --textColorI: #bfd7d5;
+  --textColorII: #ffffff;
+  --heroGradiant: linear-gradient(135deg, #25283f 0%, #05a7fb 100%);
+  --buttonsGradiant: linear-gradient(90deg, #05a7fb 0%, #67e5de 100%);
+  --sectionGradient: linear-gradient(
+    160deg,
+    #181a29 0%,
+    #25283f 50%,
+    #3b3f5c 100%
+  );
+  --cardGradiant: linear-gradient(45deg, #67e5de 0%, #bfd7d5 50%, #ffffff 100%);
+  --navFooterGradiant: linear-gradient(180deg, #25283f 0%, #1a1d2c 100%);
+  --altSectionGradient: linear-gradient(
+    145deg,
+    #0f111a 0%,
+    #1c2a3a 40%,
+    #2e4753 100%
+  );
+}
+body {
+  scroll-behavior: smooth !important;
+}
+* {
+  box-sizing: border-box !important;
+}
+button {
+  border-radius: 0.3rem !important;
+  background-color: var(--mainColorI) !important;
+  color: var(--textColorII) !important;
+  padding: 0.5rem !important;
+  transition: 0.3s;
+  border: none;
+}
+button:hover {
+  background-color: var(--secondaryColorI) !important;
+  transform: scale(1.1) !important;
+  border-radius: 0.1rem !important;
+  color: var(--mainColorII) !important;
+}
+
+nav {
+  background-image: var(--navFooterGradiant);
+}
+
+.navColor,
+.navColorIcon {
+  color: var(--textColorI) !important;
+}
+li {
+  transition: 0.3s !important;
+  border-radius: 0.3rem !important;
+  padding: 0.4rem !important;
+}
+li:hover {
+  background-color: var(--secondaryColorI) !important;
+}
+
+.hero {
+  background-image: var(--heroGradiant);
+  div h1,
+  div h3 {
+    background: var(--cardGradiant);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+  .heroPhoto {
+    width: 20% !important;
+  }
+}
+.myName {
+  color: white !important;
+}
+.aboutMe {
+  color: var(--textColorI) !important;
+  background-color: var(--mainColorI) !important;
+}
+.education {
+  background-color: var(--mainColorI) !important;
+  div {
+    border-color: var(--textColorI) !important;
+    color: var(--textColorI) !important;
+  }
+  .educationTitle {
+    color: var(--textColorI) !important;
+  }
+}
+.serviceShow {
+  transition: 0.3s !important;
+  border: 1px var(--secondaryColorI) solid !important;
+  width: 30% !important;
+  min-width: 200px !important;
+}
+.serviceShow:hover {
+  transform: scale(1.1) !important;
+}
+.skills {
+  background-color: var(--mainColorI) !important;
+  color: var(--textColorI) !important;
+}
+.services {
+  background-color: var(--mainColorI) !important;
+  color: var(--textColorI) !important;
+  button {
+    background-color: var(--secondaryColorI) !important;
+  }
+}

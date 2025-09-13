@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kamel Mohamed | Portfolio</title>
+    <!-- Icons -->
+    <link rel="stylesheet" href="./assets/css/all.min.css" />
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <!-- Style -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary  position-fixed w-100">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler bg-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon navColor"></span>
+        </button>
+        <h1 class="text-white">Portfolio</h1>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav d-flex gap-5">
+            <li class="nav-item">
+              <a class="nav-link navColor" href="#about">About Me</a>
+            </li>
+            <li class="nav-item">
+              <div class="d-flex align-items-center gap-1">
+                <i class="fa-solid fa-graduation-cap navColorIcon"></i>
+                <a class="nav-link navColor" href="#edu">Education</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <div class="d-flex align-items-center gap-1">
+                <i class="fa-solid fa-shapes navColorIcon"></i>
+                <a class="nav-link navColor" href="#skill">Skills</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <div class="d-flex align-items-center gap-1">
+                <i class="fa fa-wrench navColorIcon"></i>
+                <a class="nav-link navColor" href="#service">Services</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <div class="d-flex align-items-center gap-1">
+                <i class="fa-solid fa-laptop-code navColorIcon"></i>
+                <a class="nav-link navColor" href="#">Projects</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero d-flex align-items-center justify-content-evenly p-5">
+      <div class="d-flex flex-column gap-4">
+        <div>
+          <h1 class="fw-bold myName">Kamel Mohamed</h1>
+          <h3 class="fs-4">Front-End Web Developer</h3>
+        </div>
+        <div class="d-flex gap-3">
+          <button class="fw-bold">My Work</button>
+          <button class="fw-bold">Contact Me</button>
+        </div>
+      </div>
+      <div class="w-25 heroPhoto">
+        <img
+          src="./assets/media/heroImage.png"
+          alt=""
+          class="w-100 rounded-5"
+        />
+      </div>
+    </section>
+
+    <section class="aboutMe p-5 d-flex flex-column text-center" id="about">
+      <div>
+        <h1 class="mb-5 align-self-center">About Me</h1>
+        <p>
+          Student at the Faculty of Computers and Artificial Intelligence, Cairo
+          University, with a strong passion for problem solving, competitive
+          programming, and web development. Currently specializing in the MERN
+          stack (MongoDB, Express.js, React, Node.js), actively building
+          real-world projects to sharpen my development skills. Continuously
+          improving through internships and hands-on experience, with a growth
+          mindset and eagerness to explore new technologies.
+        </p>
+      </div>
+    </section>
+
+    <section class="education d-flex flex-column gap-5 align-items-center p-5" id="edu">
+      <h1 class="text-white align-self-center educationTitle">Education</h1>
+      <div class="d-flex flex-column gap-3">
+        <div class="text-center border border-black p-2 rounded-2">
+          <h4>
+            Faculty of Computer and Artificial Intelligence - Cairo University
+          </h4>
+          <h4>2024 - 2028</h4>
+        </div>
+        <div class="text-center border border-black p-2 rounded-2">
+          <h4>Digital Egypt Pioneers Initiative - DEPI</h4>
+          <h4>Jun 2025 - Present</h4>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills d-flex flex-column p-5 align-items-center" id="skill">
+      <h1 class="align-self-center mb-5">My Skills</h1>
+      <div class="skillsWrap">
+        <div
+          class="border border-3 border-secondary rounded-4 d-flex flex-column gap-5 p-3"
+        >
+          <div class="row">
+            <div
+              class="d-flex flex-column align-items-center col-12 col-md-6 col-lg-4"
+            >
+              <h3>HTML</h3>
+              <img src="./assets/media/skillOne.png" alt="" class="w-50" />
+            </div>
+            <div
+              class="d-flex flex-column align-items-center col-12 col-md-6 col-lg-4"
+            >
+              <h3>CSS</h3>
+              <img src="./assets/media/skillTwo.png" alt="" class="w-50" />
+            </div>
+            <div
+              class="d-flex flex-column align-items-center col-12 col-md-6 col-lg-4"
+            >
+              <h3>Bootstrap</h3>
+              <img src="./assets/media/skillThree.png" alt="" class="w-50" />
+            </div>
+          </div>
+          <div class="row">
+            <div
+              class="d-flex flex-column align-items-center col-12 col-md-6 col-lg-4"
+            >
+              <h3>Javascript</h3>
+              <img src="./assets/media/skillFour.png" alt="" class="w-50" />
+            </div>
+            <div
+              class="d-flex flex-column align-items-center col-12 col-md-6 col-lg-4"
+            >
+              <h3>Firebase</h3>
+              <img src="./assets/media/skillFive.png" alt="" class="w-50" />
+            </div>
+            <div
+              class="d-flex flex-column align-items-center col-12 col-md-6 col-lg-4"
+            >
+              <h3>Github</h3>
+              <img src="./assets/media/skillSix.png" alt="" class="w-50" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services d-flex flex-column p-5" id="service">
+      <div class="align-self-center text-center mb-5">
+        <h1>My Services</h1>
+        <p>What do I Offer ?</p>
+      </div>
+      <div class=" row  justify-content-center gap-5 p-0">
+        <div class="d-flex flex-column serviceShow justify-content-evenly col-12 col-md-6 col-lg-4">
+          <img src="./assets/media/serviceOne.jpg" class="w-100" alt="" />
+          <div class="mt-3 p-2">
+            <h5>Responsive Web Development</h5>
+            <p>
+              I build modern, mobile-friendly websites that adapt seamlessly to
+              any device.
+            </p>
+          </div>
+          <div class="p-2"><button class="w-50">Contact Me</button></div>
+        </div>
+        <div class="d-flex flex-column serviceShow justify-content-evenly col-12 col-md-6 col-lg-4">
+          <img src="./assets/media/serviceTwo.png" class="w-100" alt="" />
+          <div class="mt-3 p-2">
+            <h5>Landing Page Design</h5>
+            <p>
+              High-converting landing pages with clean layouts and smooth
+              interactions.
+            </p>
+          </div>
+          <div class="p-2"><button class="w-50">Contact Me</button></div>
+        </div>
+        <div class="d-flex flex-column serviceShow justify-content-evenly col-12 col-md-6 col-lg-4">
+          <img src="./assets/media/serviceThree.webp" class="w-100" alt="" />
+          <div class="mt-3 p-2">
+            <h5>UI/UX Implementation</h5>
+            <p>
+              Interactive and visually appealing user interfaces with attention
+              to detail.
+            </p>
+          </div>
+          <div class="p-2"><button class="w-50">Contact Me</button></div>
+        </div>
+        <div class="d-flex flex-column serviceShow justify-content-evenly col-12 col-md-6 col-lg-4">
+          <img src="./assets/media/serviceFour.png" class="w-100" alt="" />
+          <div class="mt-3 p-2">
+            <h5>Website Redesign</h5>
+            <p>
+              Refreshing outdated websites with modern design and improved
+              performance.
+            </p>
+          </div>
+          <div class="p-2"><button class="w-50">Contact Me</button></div>
+        </div>
+        <div class="d-flex flex-column serviceShow justify-content-evenly">
+          <img src="./assets/media/serviceFive.png" class="w-100" alt="" />
+          <div class="mt-3 p-2">
+            <h5>Firebase Integration</h5>
+            <p>
+              Adding authentication, databases, and admin dashboards using
+              Firebase.
+            </p>
+          </div>
+          <div class="p-2"><button class="w-50">Contact Me</button></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./assets/js/all.min.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
